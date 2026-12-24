@@ -18,7 +18,7 @@ Nothing proprietary is used, and no raw data are redistributed here. The scripts
 
 ```bash
 pip install -r requirements.txt
-./run_all.sh            # downloads ~6 GB to ~/xtw_raw (set XTW_RAW to change), then runs everything
+bash run_all.sh            # downloads ~6 GB to ~/xtw_raw (set XTW_RAW to change), then runs everything
 ```
 
 The full run takes about 30-60 minutes on a laptop.
