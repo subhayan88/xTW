@@ -1,0 +1,7 @@
+model,term,pct_per_sd,p
+Value-based (Greve et al.),vom_pos,15.32787545358627,3.974664542616472e-254
+Value-based (Greve et al.),vom_neg,-13.521568040197064,4.784406999115973e-252
+State + value-based,vom_pos,8.745622795200969,9.435084698284307e-72
+State + value-based,vom_neg,-12.88118706488276,2.438604955798531e-194
+Semi value-based (Greve et al.),init_adv,-4.623047290301507,1.2972911797284036e-55
+Semi value-based (Greve et al.),performance,17.033224095586895,0.0
